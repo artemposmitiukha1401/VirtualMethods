@@ -4,8 +4,8 @@ project(AnimalsIneritanceVirtual)
 set(CMAKE_CXX_STANDARD 20)
 
 add_executable(AnimalsIneritanceVirtual src/main.cpp
-        src/Animal.cpp
-        include/Animal.h
+        src/animal.cpp
+        include/animal.h
         src/herbivores.cpp
         include/herbivores.h
         src/rabbit.cpp
@@ -21,4 +21,11 @@ add_executable(AnimalsIneritanceVirtual src/main.cpp
         src/eagle.cpp
         include/eagle.h
         src/shark.cpp
-        include/shark.h)
+        include/shark.h
+        include/IFly.h
+        include/IAction.h
+        include/ISwim.h
+        src/Snake.cpp
+        src/Snake.h
+        include/ICreep.h
+)

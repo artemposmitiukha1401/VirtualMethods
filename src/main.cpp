@@ -1,13 +1,13 @@
 #include <iostream>
 
-#include "../include/herbivores.h"
-#include "../include/carnivores.h"
-#include "../include/rabbit.h"
-#include "../include/eagle.h"
-#include "../include/shark.h"
-#include "../include/wolf.h"
-#include "../include/elephant.h"
-#include "../include/giraffe.h"
+#include "../include/Herbivores.h"
+#include "../include/Carnivores.h"
+#include "../include/Rabbit.h"
+#include "../include/Eagle.h"
+#include "../include/Shark.h"
+#include "../include/Wolf.h"
+#include "../include/Elephant.h"
+#include "../include/Giraffe.h"
 
 void PrintHerbivores() {
     std::cout << "Herbivores:\n"
@@ -24,18 +24,18 @@ void PrintCarnivores() {
 }
 
 int main() {
-    carnivores *carnivore = nullptr;
-    herbivores *herbivore = nullptr;
+    Carnivores *carnivore = nullptr;
+    Herbivores *herbivore = nullptr;
 
     int choice = 0;
 
     PrintHerbivores();
-    std::cout << "enter your choice: ";
+    std::cout << "Enter your choice: ";
     std::cin >> choice;
 
     switch (choice) {
         case 1:
-            herbivore = new rabbit(
+            herbivore = new Rabbit(
                 "Snowball",
                 2,
                 2.5,
@@ -48,7 +48,7 @@ int main() {
             break;
 
         case 2:
-            herbivore = new elephant(
+            herbivore = new Elephant(
                 "Dumbo",
                 15,
                 540.0,
@@ -61,7 +61,7 @@ int main() {
             break;
 
         case 3:
-            herbivore = new giraffe(
+            herbivore = new Giraffe(
                 "Longneck",
                 7,
                 800.0,
@@ -78,12 +78,12 @@ int main() {
     }
 
     PrintCarnivores();
-    std::cout << "enter your choice: ";
+    std::cout << "Enter your choice: ";
     std::cin >> choice;
 
     switch (choice) {
         case 1:
-            carnivore = new eagle(
+            carnivore = new Eagle(
                 "Skyhunter",
                 5,
                 6.2,
@@ -97,7 +97,7 @@ int main() {
             break;
 
         case 2:
-            carnivore = new wolf(
+            carnivore = new Wolf(
                 "Ghost",
                 4,
                 38.0,
@@ -111,7 +111,7 @@ int main() {
             break;
 
         case 3:
-            carnivore = new shark(
+            carnivore = new Shark(
                 "Razorfin",
                 10,
                 350.0,
@@ -129,15 +129,15 @@ int main() {
             break;
     }
     if (herbivore) {
-        herbivore->print();
-        herbivore->move();
-        herbivore->eat();
+        herbivore->Print();
+        herbivore->Move();
+        herbivore->Eat();
     }
     std::cout << "----------------------\n";
     if (carnivore) {
-        carnivore->print();
-        carnivore->move();
-        carnivore->eat();
+        carnivore->Print();
+        carnivore->Move();
+        carnivore->Eat();
     }
 
     delete herbivore;

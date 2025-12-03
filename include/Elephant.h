@@ -1,22 +1,22 @@
 #ifndef ANIMALSINERITANCEVIRTUAL_ELEPHANT_H
 #define ANIMALSINERITANCEVIRTUAL_ELEPHANT_H
-#include "herbivores.h"
+#include "Herbivores.h"
 
 
-class elephant : public herbivores {
+class Elephant : public Herbivores {
     double tusk_length = 0.0;
     double trunk_length = 0.0;
 
 public:
-    elephant(const std::string &name, int age, double weight,
+    Elephant(const std::string &name, int age, double weight,
              const std::string &habitat,
              const std::string &favourite_plant, int plants_eaten, double tusk_length, double trunk_length);
 
-    void print() const override;
+    void Print() const override;
 
-    void move() const override;
+    void Move() const override;
 
-    void eat() const override;
+    void Eat() const override;
 };
 
 
