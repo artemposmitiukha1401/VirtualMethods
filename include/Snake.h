@@ -1,7 +1,7 @@
 #ifndef ANIMALSINERITANCEVIRTUAL_SNAKE_H
 #define ANIMALSINERITANCEVIRTUAL_SNAKE_H
-#include "../include/Carnivores.h"
-#include "../include/ICreep.h"
+#include "Carnivores.h"
+#include "ICreep.h"
 
 class Snake : public Carnivores, public ICreep {
     double length = 0.0;

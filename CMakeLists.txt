@@ -26,6 +26,6 @@ add_executable(AnimalsIneritanceVirtual src/main.cpp
         include/IAction.h
         include/ISwim.h
         src/Snake.cpp
-        src/Snake.h
+        include/Snake.h
         include/ICreep.h
 )
